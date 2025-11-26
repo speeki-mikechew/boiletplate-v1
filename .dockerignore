@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+.git
+README.md
+Dockerfile
+gitlab-ci.yml
+.gitignore
+build

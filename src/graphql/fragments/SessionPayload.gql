@@ -1,0 +1,4 @@
+fragment SessionPayload on SessionPayload {
+    refreshToken
+    sessionToken
+}

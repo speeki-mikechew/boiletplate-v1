@@ -1,0 +1,6 @@
+{
+    "commitUrlFormat": "https://gitlab.integracall.com/speeki/frontend/client-admin/nicole-ai/commit/{{hash}}",
+    "compareUrlFormat": "https://gitlab.integracall.com/speeki/frontend/client-admin/nicole-ai/compare/{{previousTag}}...{{currentTag}}",
+    "issueUrlFormat": "https://gitlab.integracall.com/speeki/frontend/client-admin/nicole-ai/issues/{{id}}",
+    "userUrlFormat": "https://gitlab.integracall.com/gitlab/{{user}}"
+}

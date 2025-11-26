@@ -1,0 +1,6 @@
+fragment NicoleGPTSessionEntry on NicoleGptSessionEntry {
+    uuid
+    content
+    isAssistant
+    sourcesUsed
+}

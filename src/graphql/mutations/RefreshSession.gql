@@ -1,0 +1,5 @@
+mutation RefreshSession($token: JWT!) {
+    refreshSession(token: $token) {
+        ...SessionPayload
+    }
+}

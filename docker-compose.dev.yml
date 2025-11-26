@@ -1,0 +1,17 @@
+version: '3.7'
+services:
+    nicole-ai-web:
+        image: registry.dndgit.com/js/react/nicole-ai/${IMAGE}
+        environment:
+            VIRTUAL_HOST: ${URL}
+            REACT_APP_APP_DOMAIN: ${URL}
+            LETSENCRYPT_HOST: ${URL}
+            LETSENCRYPT_EMAIL: ${GITLAB_USER_EMAIL}
+        networks:
+            - proxy
+        restart: unless-stopped
+
+networks:
+    proxy:
+        external:
+            name: nginx-proxy

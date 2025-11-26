@@ -1,0 +1,7 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": [
+        "local>speeki/other/renovate/bot:default.json5",
+        "local>speeki/other/renovate/frontend-config"
+    ]
+}

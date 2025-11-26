@@ -1,0 +1,12 @@
+{
+    "$schema": "https://unpkg.com/knip@2/schema.json",
+    "entry": ["src/main.tsx", ".storybook/main.js", ".storybook/preview.tsx"],
+    "ignore": [
+        "src/graphql/generated/*",
+        "src/components/ions/fonts.tsx",
+        ".prettierrc.cjs",
+        "src/types/graphql/*"
+    ],
+    "ignoreDependencies": ["@sentry/react"],
+    "project": ["src/**/*.ts", "src/**/*.tsx"]
+}

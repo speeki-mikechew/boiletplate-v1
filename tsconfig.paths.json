@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./",
+        "paths": {
+            "@assets/*": ["src/assets/*"],
+            "@boot/*": ["src/boot/*"],
+            "@components/*": ["src/components/*"],
+            "@pages/*": ["src/pages/*"],
+            "@routes/*": ["src/routes/*"],
+            "@services/*": ["src/services/*"],
+            "@shared/*": ["src/shared/*"],
+            "@storybook/*": ["src/storybook/*"],
+            "@utils/*": ["src/utils/*"],
+            "@graphql/*": ["src/graphql/*"],
+            "@@types/*": ["src/types/*"]
+        }
+    }
+}

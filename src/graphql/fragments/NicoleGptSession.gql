@@ -1,0 +1,10 @@
+fragment NicoleGPTSession on NicoleGptSession {
+    uuid
+    description
+    # TODO: implement infinite scroll later
+    entries(input: { paging: { limit: 100, offset: 1 } }) {
+        nodes {
+            ...NicoleGPTSessionEntry
+        }
+    }
+}
